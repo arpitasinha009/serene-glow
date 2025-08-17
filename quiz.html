@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skincare Quiz</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header><img src="logo.png" class="logo" alt="Logo"/><h1>Serene Glow</h1></header>
+
+  <main class="quiz-container">
+    <form id="quizForm">
+      <!-- Step 1 -->
+      <div class="step active" id="step1">
+        <h2>What is your skin type?</h2>
+        <label><input type="radio" name="skinType" value="Oily" required> Oily</label>
+        <label><input type="radio" name="skinType" value="Dry"> Dry</label>
+        <label><input type="radio" name="skinType" value="Combination"> Combination</label>
+        <label><input type="radio" name="skinType" value="Sensitive"> Sensitive</label>
+        <button type="button" class="next">Next</button>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step" id="step2">
+        <h2>What are your main concerns?</h2>
+        <label><input type="checkbox" name="concern" value="Acne"> Acne</label>
+        <label><input type="checkbox" name="concern" value="Pigmentation"> Pigmentation</label>
+        <label><input type="checkbox" name="concern" value="Aging"> Aging</label>
+        <label><input type="checkbox" name="concern" value="Dryness"> Dryness</label>
+        <div class="navigation">
+          <button type="button" class="prev">Previous</button>
+          <button type="button" class="next">Next</button>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step" id="step3">
+        <h2>Age group?</h2>
+        <label><input type="radio" name="ageGroup" value="Under 18" required> Under 18</label>
+        <label><input type="radio" name="ageGroup" value="18-25"> 18–25</label>
+        <label><input type="radio" name="ageGroup" value="26-35"> 26–35</label>
+        <label><input type="radio" name="ageGroup" value="36+"> 36+</label>
+        <div class="navigation">
+          <button type="button" class="prev">Previous</button>
+          <button type="submit">See Results</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
